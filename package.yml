@@ -17,14 +17,14 @@ upstream:
   tag-pattern: '^v(\d+\.\d+\.\d+)$'
   version-template: '{1}'
   versioning: semver
-  version: 3.8.0
+  version: 3.8.1
   # Fix releases have followed within a week of a release.
   cooldown: 72h
   # SIPp publishes no checksums or signatures. The hash is the digest GitHub
   # records for the release asset.
   artifact:
     url: https://github.com/SIPp/sipp/releases/download/v{version}/sipp-{version}.tar.gz
-    sha256: a3e3993bf9369caaae1f5366507d429acb9669dcf678cfacfd01c907102f74c3
+    sha256: 9b21a458e5bbe8f1d5d580b17fab1acfde36794efe56e9b91ad2571ef1592c22
 image:
   entrypoint: [sipp]
   cmd: [-h]
