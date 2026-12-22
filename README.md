@@ -173,7 +173,7 @@ SIPp publishes no signatures or checksum files. The SHA-256 in `package.yml` is 
 
 ## Updates
 
-The project checks the releases of [SIPp/sipp](https://github.com/SIPp/sipp/releases) every 15 minutes. A release is picked up once it is 72 hours old, since SIPp's fix releases have come within days of a release. Its source tarball is checked against the digest GitHub records for the release asset, the new version and the tarball's SHA-256 are committed to `package.yml`, and the images are rebuilt. Only the newest release by version number is built, so a later fix release of an older series, such as 3.7, is skipped; tags of older versions stay as they were last built.
+The project checks the releases of [SIPp/sipp](https://github.com/SIPp/sipp/releases) several times a day. A release is picked up once it is 72 hours old, since SIPp's fix releases have come within days of a release. Its source tarball is checked against the digest GitHub records for the release asset, the new version and the tarball's SHA-256 are committed to `package.yml`, and the images are rebuilt. Only the newest release by version number is built, so a later fix release of an older series, such as 3.7, is skipped; tags of older versions stay as they were last built.
 
 The images of the current version are also rebuilt when the Ubuntu or Alpine base image changes and at least every 7 days, so distro security fixes, including those for OpenSSL and libpcap, reach the current tags.
 
